@@ -1,0 +1,3 @@
+[submodule "smart-contracts/compact-contracts"]
+	path = smart-contracts/compact-contracts
+	url = https://github.com/Nocturne-Labs/compact-contracts.git
